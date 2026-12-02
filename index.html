@@ -219,6 +219,11 @@ a { color: inherit; }
 .color { display: grid; justify-items: center; gap: 6px; font-size: .74rem; color: var(--tinta-suave); text-align: center; width: 56px; }
 .color i { position: relative; width: 40px; height: 40px; border-radius: 50%; border: 1px solid #b9cfd2; overflow: hidden; }
 .color i::after { content: ""; position: absolute; left: 50%; top: -4px; bottom: -4px; width: 2px; background: #c0392b; transform: translateX(-50%) rotate(45deg); }
+.pasos-hotel { margin: 2px 0 4px; padding: 0; list-style: none; counter-reset: paso; display: grid; gap: 10px; }
+.pasos-hotel li { counter-increment: paso; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; align-items: start; }
+.pasos-hotel li::before { content: counter(paso); width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--oro); color: var(--oro); display: grid; place-items: center; font: 500 .85rem/1 var(--f-texto); margin-top: 1px; }
+.pasos-hotel b { font-weight: 500; color: var(--noche); }
+.tarjeta .btn { justify-self: start; }
 .codigo-hotel { display: inline-block; font-family: var(--f-titulo); font-size: 1.15rem; color: var(--noche); background: var(--celeste); padding: 6px 12px; border-radius: 8px; letter-spacing: .04em; }
 .tel { font-variant-numeric: tabular-nums; font-weight: 500; user-select: all; }
 
@@ -523,9 +528,15 @@ input::placeholder { color: rgba(255,255,255,.45); }
       <div class="tarjeta">
         <span class="eyebrow" data-i18n="hotel-eyebrow">Hospedaje</span>
         <h3>InterContinental Miramar</h3>
-        <p data-i18n="hotel-p">Tenemos una tarifa especial para nuestros invitados en el hotel de la recepción. Al reservar, mencione:</p>
-        <span class="codigo-hotel">Boda Morgan García</span>
-        <p class="nota"><span data-i18n="hotel-tel">Reservas:</span> <span class="tel">+507 206-8888</span></p>
+        <p data-i18n="hotel-p">Tenemos una tarifa especial para los invitados que deseen hospedarse en el hotel de la recepción. Aplica para las noches del 12, 13 y 14 de febrero.</p>
+        <ol class="pasos-hotel">
+          <li><span data-i18n="hotel-paso1">Reserve en línea con el botón de abajo. <b>No se solicita tarjeta de crédito.</b></span></li>
+          <li><span data-i18n="hotel-paso2">Al llegar al hotel, indique en recepción que su reserva es para la <span class="codigo-hotel">Boda Morgan García</span>.</span></li>
+          <li><span data-i18n="hotel-paso3">Se le aplicará la tarifa especial y el pago se realiza directamente en el hotel.</span></li>
+        </ol>
+        <a class="btn oro" href="https://www.ihg.com/intercontinental/hotels/us/es/panama-city/pcyha/hoteldetail?fromRedirect=true&amp;qSrt=sBR&amp;qIta=99502056&amp;icdv=99502056&amp;qSlH=PCYHA&amp;qCpid=100211199&amp;qAAR=ILXD7&amp;qRtP=ILXD7&amp;setPMCookies=true&amp;qSHBrC=IC&amp;qDest=Miramar%20Plaza%2C%20Balboa%20Ave.%2C%20Panama%20City%2C%20PA&amp;showApp=true&amp;adjustMonth=false&amp;srb_u=1" target="_blank" rel="noopener"><svg><use href="#i-estrella"/></svg><span data-i18n="hotel-btn">Reservar habitación</span></a>
+        <p class="nota" data-i18n="hotel-fotos">En la página de reserva también puede ver fotos de las habitaciones y del hotel.</p>
+        <p class="nota"><span data-i18n="hotel-tel">O por teléfono:</span> <span class="tel">+507 206-8888</span></p>
       </div>
 
       <div class="tarjeta">
@@ -714,8 +725,12 @@ const EN = {
   "vest-p": "Join our Arabian night with an accessory, a scarf or another Arabian-inspired detail.",
   "vest-reservados": "Colors reserved for the couple and the wedding party:",
   "c-marfil": "Ivory", "c-blanco": "White", "c-turquesa": "Turquoise", "c-dorado": "Gold",
-  "hotel-eyebrow": "Where to stay", "hotel-p": "We have a special rate for our guests at the reception hotel. When booking, mention:",
-  "hotel-tel": "Reservations:", "ninos-eyebrow": "Family & parking", "ninos-titulo": "Children are welcome",
+  "hotel-eyebrow": "Where to stay", "hotel-p": "We have a special rate for guests who wish to stay at the reception hotel. It applies to the nights of February 12, 13 and 14.",
+  "hotel-paso1": "Book online with the button below. <b>No credit card is required.</b>",
+  "hotel-paso2": "When you arrive, let the front desk know your reservation is for the <span class=\"codigo-hotel\">Boda Morgan García</span>.",
+  "hotel-paso3": "The special rate will be applied and you pay directly at the hotel.",
+  "hotel-btn": "Book a room", "hotel-fotos": "The booking page also has photos of the rooms and the hotel.",
+  "hotel-tel": "Or by phone:", "ninos-eyebrow": "Family & parking", "ninos-titulo": "Children are welcome",
   "parking-p": "There is parking at the church. The hotel offers valet parking for $5 for the whole night, with your car kept secure.",
   "viaje-eyebrow": "Coming from abroad", "viaje-titulo": "Traveling to Panama",
   "v1-t": "Tocumen Airport (PTY)", "v1-p": "About 30–40 minutes from the hotel, depending on traffic. Uber and taxis are available at the airport.",
