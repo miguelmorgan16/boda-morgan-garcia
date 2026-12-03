@@ -296,6 +296,7 @@ input::placeholder { color: rgba(255,255,255,.45); }
 .contacto-item small { font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--oro-claro); }
 .contacto-item b { font-family: var(--f-titulo); font-weight: 400; font-size: 1.25rem; color: var(--blanco); }
 .contacto-item a { display: inline-flex; align-items: center; gap: 8px; color: var(--celeste); text-decoration: none; font-variant-numeric: tabular-nums; }
+.contacto-item .rol { font-size: .9rem; font-style: italic; color: var(--oro-claro); margin-top: -4px; }
 .contacto-item a:hover { text-decoration: underline; }
 .contacto-item svg { width: 16px; height: 16px; }
 
@@ -668,9 +669,9 @@ input::placeholder { color: rgba(255,255,255,.45); }
     <div class="panel contacto">
       <h3 data-i18n="cont-h">Para cualquier consulta</h3>
       <div class="contactos">
-        <div class="contacto-item"><small data-i18n="cont-antes">Antes de la boda</small><b>Miguel</b><a href="https://wa.me/50760104662" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>6010-4662</a></div>
-        <div class="contacto-item"><small data-i18n="cont-antes">Antes de la boda</small><b>Yorleyns</b><a href="https://wa.me/50765688411" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>6568-8411</a></div>
-        <div class="contacto-item"><small data-i18n="cont-dia">El día del evento</small><b>Tammy Isaac</b><a href="https://wa.me/50762792775" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>6279-2775</a></div>
+        <div class="contacto-item"><small data-i18n="cont-antes">Antes de la boda</small><b>Miguel</b><span class="rol" data-i18n="rol-novio">Novio</span><a href="https://wa.me/50760104662" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>6010-4662</a></div>
+        <div class="contacto-item"><small data-i18n="cont-antes">Antes de la boda</small><b>Yorleyns</b><span class="rol" data-i18n="rol-novia">Novia</span><a href="https://wa.me/50765688411" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>6568-8411</a></div>
+        <div class="contacto-item"><small data-i18n="cont-dia">El día del evento</small><b>Tammy Isaac</b><span class="rol" data-i18n="rol-dama">Dama de honor</span><a href="https://wa.me/50762792775" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>6279-2775</a></div>
       </div>
     </div>
 
@@ -752,7 +753,7 @@ const EN = {
   "reg-p2": "For Yappy or a bank transfer, enter the code printed on your invitation:",
   "reg-codigo": "Invitation code", "reg-ph": "Invitation code", "reg-ver": "Show details",
   "reg-error": "That code isn't right. Check your invitation and try again.",
-  "cont-h": "For any questions", "cont-antes": "Before the wedding", "cont-dia": "On the wedding day"
+  "cont-h": "For any questions", "cont-antes": "Before the wedding", "cont-dia": "On the wedding day", "rol-dama": "Maid of honor", "rol-novio": "Groom", "rol-novia": "Bride"
 };
 
 /* ============ IDIOMA ============ */
